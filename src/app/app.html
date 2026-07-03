@@ -1,0 +1,29 @@
+<main class="shell">
+  <section class="panel">
+    <p class="eyebrow">Angular inputs in a generic base class</p>
+    <h1>Can a subclass read inherited signal inputs with <code>this.input1()</code>?</h1>
+
+    <div class="grid">
+      <label>
+        <span>input1</span>
+        <input #nameInput value="Angular" />
+      </label>
+
+      <label>
+        <span>input2</span>
+        <input #countInput type="number" value="4" />
+      </label>
+    </div>
+
+    <p class="note">
+      The component code uses a generic base class and reads the inherited inputs inside a computed.
+    </p>
+
+    <div class="result">
+      <div>
+        <span class="label">Expression</span>
+        <strong>{{ test() }}</strong>
+      </div>
+    </div>
+  </section>
+</main>
